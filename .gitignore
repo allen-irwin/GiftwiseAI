@@ -1,0 +1,7 @@
+.env
+giftwise_memory.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
